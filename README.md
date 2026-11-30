@@ -1,6 +1,6 @@
 # security notes
 
-My notes and write-ups while learning offensive security. Right now this is mostly PortSwigger Web Security Academy lab solutions, and I'll add more topics as I go.
+My notes and write-ups while learning offensive security. Right now this is mostly PortSwigger Web Security Academy lab solutions plus some reverse engineering, and I'll add more topics as I go.
 
 ## PortSwigger labs
 
@@ -15,5 +15,10 @@ My notes and write-ups while learning offensive security. Right now this is most
 - Username enumeration via different responses — Apprentice
 - 2FA simple bypass — Apprentice
 
+## Reverse engineering
+
+### Crackmes
+- [MyFirst.exe – patching a password check in x64dbg](reverse-engineering/01-crackmes/01-myfirst-patch-jump.md) — x64dbg, jump patching
+
 ## Note
-These write-ups are based on deliberately vulnerable practice labs, for educational purposes only.
+These write-ups are based on deliberately vulnerable practice labs and course exercises, for educational purposes only.
