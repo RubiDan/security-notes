@@ -12,8 +12,15 @@ My notes and write-ups while learning offensive security. Right now this is most
 - [Retrieve data from other tables](portswigger/01-sql-injection/05-retrieve-data-from-other-tables.md) — Practitioner
 
 ### Authentication
-- Username enumeration via different responses — Apprentice
-- 2FA simple bypass — Apprentice
+- [Username enumeration via different responses](portswigger/02-authentication/01-username-enumeration-via-different-responses.md) — Apprentice
+- [2FA simple bypass](portswigger/02-authentication/02-2fa-simple-bypass.md) — Apprentice
+- [Password reset broken logic](portswigger/02-authentication/03-password-reset-broken-logic.md) — Apprentice
+
+### Path traversal
+- [File path traversal, simple case](portswigger/03-path-traversal/01-simple-case.md) — Apprentice
+
+### OS command injection
+- [OS command injection, simple case](portswigger/04-os-command-injection/01-simple-case.md) — Apprentice
 
 ## Reverse engineering
 
