@@ -24,7 +24,7 @@ My notes and write-ups while learning offensive security. Right now this is most
 
 ### Business logic
 - [Excessive trust in client-side controls](portswigger/05-business-logic/01-excessive-trust-in-client-side-controls.md) — Apprentice
-- [High-level logic vulnerability](portswigger/05-business-logic/02-high-level-logic-vulnerability.md) — Apprentice
+- [High-level logic vulnerability](portswigger/05-business-logic/02-logic-flaws-high-level) — Apprentice
 
 ## Reverse engineering
 
