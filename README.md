@@ -22,6 +22,10 @@ My notes and write-ups while learning offensive security. Right now this is most
 ### OS command injection
 - [OS command injection, simple case](portswigger/04-os-command-injection/01-simple-case.md) — Apprentice
 
+### Business logic
+- [Excessive trust in client-side controls](portswigger/05-business-logic/01-excessive-trust-in-client-side-controls.md) — Apprentice
+- [High-level logic vulnerability](portswigger/05-business-logic/02-high-level-logic-vulnerability.md) — Apprentice
+
 ## Reverse engineering
 
 ### Crackmes

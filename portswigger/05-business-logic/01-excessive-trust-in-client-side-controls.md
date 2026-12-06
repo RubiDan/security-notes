@@ -1,9 +1,9 @@
 # Excessive trust in client-side controls
 
-**Source:** [PortSwigger Web Security Academy](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls)
-**Level:** Apprentice
-**Vulnerability class:** Business logic
-**Date:** 2026-12-05
+- **Source:** [PortSwigger](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-excessive-trust-in-client-side-controls)
+- **Level:** Apprentice
+- **Vulnerability class:** Business logic
+- **Date:** 2026-12-05
 
 ## Goal
 The shop's purchasing workflow doesn't properly validate user input.
